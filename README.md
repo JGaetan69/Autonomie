@@ -1,2 +1,0 @@
-# Autonomie
-Exos en autonomie
