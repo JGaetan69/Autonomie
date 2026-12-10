@@ -4,3 +4,12 @@ Formation
 Git
 Jaime
 Bien
+Yes
+No
+Maybe
+IDK
+Can
+You
+Repeat
+The
+Question
