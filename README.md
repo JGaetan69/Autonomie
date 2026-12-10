@@ -13,3 +13,9 @@ You
 Repeat
 The
 Question
+- WE
+- WILL
+- WE
+- WILL
+- ROCK
+- YOU
